@@ -1,6 +1,6 @@
 # Refuse a missing price
 
-**Exhibition rentals** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3603) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#refuse-a-missing-price)
+**Exhibition rentals** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3603)
 
 **Can the assistant quote a booth price?** An event organiser asks how much a booth costs. A page full of numbers might tempt a system to use a measurement as a price.
 
